@@ -1,0 +1,72 @@
+<repomix><directory_structure>.github/
+  workflows/
+    ci.yml
+docs/
+  DISCOVERY.md
+  INVARIANTS.md
+  PROJECT.md
+src/
+  browserUi.js
+  crawler.js
+  csv.js
+  dcinsideUrls.js
+  discovery.js
+  errorDisplay.js
+  errors.js
+  messaging.js
+  parser.js
+  rateLimit.js
+  resultAggregation.js
+  resultDisplay.js
+  resultFilters.js
+  resultOrdering.js
+  searchUrls.js
+  storage.js
+tests/
+  backgroundSource.test.js
+  browserUi.test.js
+  crawler.test.js
+  csv-rateLimit.test.js
+  dcinsideUrls.test.js
+  discovery.test.js
+  errorDisplay.test.js
+  galleryContext.test.js
+  parser.test.js
+  readme.test.js
+  resultAggregation.test.js
+  resultDisplay.test.js
+  resultFilters.test.js
+  resultOrdering.test.js
+  run-tests.js
+  searchUrls.test.js
+  sidepanelMarkup.test.js
+  sidepanelSource.test.js
+  storage.test.js
+tools/
+  dc-discovery-snippet.js
+  validate-extension.js
+.gitignore
+AGENTS.md
+background.js
+CHANGELOG.md
+CLAUDE.md
+content.js
+DESIGN.md
+manifest.json
+options.css
+options.html
+options.js
+oracle-oneclick-v2.sh
+oracle-oneclick-v3.sh
+oracle-oneclick.sh
+oracle-poe2-recover-all.sh
+oracle-report-to-github.sh
+oracle-selfheal-remote-v3.sh
+package.json
+popup.css
+popup.html
+popup.js
+README.md
+sidepanel.css
+sidepanel.html
+sidepanel.js</directory_structure></repomix>
